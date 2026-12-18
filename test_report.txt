@@ -1,0 +1,17 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.2.0, pluggy-1.7.0 -- /usr/bin/python3
+cachedir: .pytest_cache
+rootdir: /content
+plugins: anyio-4.16.0, langsmith-0.16.12, typeguard-4.7.0, platformdirs-4.15.1
+collecting ... collected 6 items
+
+test_v4_1_stress_suite.py::test_01_metadata_and_symbols PASSED           [ 16%]
+test_v4_1_stress_suite.py::test_02_rogue_account_999999999999 PASSED     [ 33%]
+test_v4_1_stress_suite.py::test_03_chaos_injection_cors_replay_gate PASSED [ 50%]
+test_v4_1_stress_suite.py::test_04_deterministic_cleanup PASSED          [ 66%]
+test_v4_1_stress_suite.py::test_05_mock_aws_waf_and_logs PASSED          [ 83%]
+test_v4_1_stress_suite.py::test_06_stubber_bedrock_guardrail PASSED      [100%]
+
+============================== 6 passed in 1.06s ===============================
+
+HARDENED & VERIFIED: 100% | VULNERABLE / FAILED: 0
